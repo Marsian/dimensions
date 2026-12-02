@@ -1,0 +1,51 @@
+{
+  "name": "dsh-browser-element-dimensions",
+  "version": "0.3.0",
+  "type": "module",
+  "description": "在内置浏览器里测量元素间距：十字准星四臂自动吸附最近边界，并显示像素尺寸。",
+  "license": "MIT",
+  "author": "Felix Niklas（原版 Dimensions 扩展，MIT）；DSH 移植版",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "browser",
+    "ruler",
+    "dimensions",
+    "measure"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "images",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}

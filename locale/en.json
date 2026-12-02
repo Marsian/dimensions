@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Dimensions",
+    "description": "Measure element spacing in the built-in browser. Turn it on and the pointer becomes a crosshair whose four arms snap to the nearest element boundary, with the pixel size shown on the canvas."
+  }
+}

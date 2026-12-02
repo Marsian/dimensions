@@ -1,0 +1,3 @@
+- insert:
+    - id: browser-element-dimensions
+      name: 'dsh-browser-element-dimensions'
